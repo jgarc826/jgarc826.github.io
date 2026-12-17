@@ -11,7 +11,7 @@ export const site = {
 
 export const intro = {
   greeting:
-    "Hello! My name is Jessy Garcia, and I'm a Data Science graduate from UC Riverside (Class of 2026) with experience in software engineering, research, and teaching.",
+    "Hello! My name is Jessy Garcia, and I'm a Data Science Graduate from UC Riverside (Chancellor's Scholar, 3.6 GPA) with experience in software engineering, research, and teaching.",
 };
 
 export type Project = {
