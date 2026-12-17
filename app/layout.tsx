@@ -4,7 +4,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "Jessy Garcia",
   description:
-    "Personal site of Jessy Garcia — data science student at UC Riverside.",
+    "Personal site of Jessy Garcia — data scientist and software engineer, UC Riverside Class of 2026.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
